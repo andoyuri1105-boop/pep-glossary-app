@@ -1,0 +1,623 @@
+[
+  {
+    "category": "基礎",
+    "term": "RLHF（人間のフィードバックによる強化学習）",
+    "english": "Reinforcement Learning from Human Feedback",
+    "definition": "人が応答の良し悪しを比較評価し、その評価から作った報酬をもとにモデルを調整する手法。",
+    "id": "rlhf",
+    "url": "https://prompt.or.jp/glossary/rlhf",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "温度",
+    "english": "temperature",
+    "definition": "出力のランダムさを調整するパラメータ。低いほど安定し、高いほど多様な出力になる。",
+    "id": "temperature",
+    "url": "https://prompt.or.jp/glossary/temperature",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "機械学習",
+    "english": "machine learning",
+    "definition": "データからパターンを学び、規則を人が書かずに判断できるようにする技術。AIの一分野。",
+    "id": "ml",
+    "url": "https://prompt.or.jp/glossary/machine-learning",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "コンテキストウィンドウ",
+    "english": "context window",
+    "definition": "LLMが一度に参照できる文章の上限（トークン数）。ここに入らない情報はモデルにとって存在しない。",
+    "id": "context-window",
+    "url": "https://prompt.or.jp/glossary/context-window",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "事前学習",
+    "english": "pretraining",
+    "definition": "大量の文章で「次のトークンを当てる」訓練を行い、言語の一般的なパターンを学ばせる段階。",
+    "id": "pretraining",
+    "url": "https://prompt.or.jp/glossary/pretraining",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "深層学習（ディープラーニング）",
+    "english": "deep learning",
+    "definition": "層を深く重ねたニューラルネットワークを使う機械学習。画像や言語で高い性能を出す。",
+    "id": "dl",
+    "url": "https://prompt.or.jp/glossary/deep-learning",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "生成AI",
+    "english": "generative AI",
+    "definition": "文章・画像・音声などを新しく作り出すAI。大量のデータから学んだパターンをもとに出力を生成する。",
+    "id": "genai",
+    "url": "https://prompt.or.jp/glossary/generative-ai",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "大規模言語モデル（LLM）",
+    "english": "Large Language Model",
+    "definition": "大量の文章で「次の単語を予測する」訓練を受けた巨大なニューラルネットワーク。文章の生成AIの中核。",
+    "id": "llm",
+    "url": "https://prompt.or.jp/glossary/llm",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "知識の締切（カットオフ）",
+    "english": "knowledge cutoff",
+    "definition": "モデルの学習データに含まれる情報の最終時点。それ以降の出来事はモデルは知らない。",
+    "id": "knowledge-cutoff",
+    "url": "https://prompt.or.jp/glossary/knowledge-cutoff",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "トークン",
+    "english": "token",
+    "definition": "LLMが文章を扱う最小単位。単語や文字の断片で、料金やコンテキストの長さはトークン数で数える。",
+    "id": "token",
+    "url": "https://prompt.or.jp/glossary/token",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "Transformer",
+    "english": "Transformer",
+    "definition": "2017年に登場したニューラルネットワークの構造。文中の単語同士の関係を捉える「注意機構」を持ち、現在のLLMの土台。",
+    "id": "transformer",
+    "url": "https://prompt.or.jp/glossary/transformer",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "ニューラルネットワーク",
+    "english": "neural network",
+    "definition": "入力に重みをかけて次の層へ渡す計算を重ねたモデル。重みを学習で調整する。",
+    "id": "neural-network",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "基礎",
+    "term": "パラメータ",
+    "english": "parameter",
+    "definition": "モデルが学習で調整する数値の総称。数が多いほど複雑なパターンを学べるが、計算コストも増える。",
+    "id": "parameter",
+    "url": "https://prompt.or.jp/glossary/parameter",
+    "urlVerified": true
+  },
+  {
+    "category": "基礎",
+    "term": "ハルシネーション",
+    "english": "hallucination",
+    "definition": "LLMが事実と異なる内容を、もっともらしく自信ありげに出力する現象。仕組み上ゼロにはできない。",
+    "id": "hallucination",
+    "url": "https://prompt.or.jp/glossary/hallucination",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "区切り文字（デリミタ）",
+    "english": "delimiter",
+    "definition": "指示と資料、複数の入力を「###」や XML タグなどで明確に分ける書き方。",
+    "id": "delimiter",
+    "url": "https://prompt.or.jp/glossary/delimiter",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "構造化出力",
+    "english": "structured output",
+    "definition": "JSONなど決まったスキーマに従った出力をモデルに強制する機能。プログラムから安全に扱える。",
+    "id": "structured-output",
+    "url": "https://prompt.or.jp/glossary/structured-output",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "自己整合性（Self-Consistency）",
+    "english": "Self-Consistency",
+    "definition": "同じ問題を複数回解かせ、多数決で答えを決める手法。推論の揺れを減らす。",
+    "id": "self-consistency",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "システムプロンプト",
+    "english": "system prompt",
+    "definition": "会話全体に適用される前提の指示。役割・ルール・出力形式などを固定するために使う。",
+    "id": "system-user",
+    "url": "https://prompt.or.jp/glossary/system-prompt",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "出力形式の指定",
+    "english": "output format specification",
+    "definition": "箇条書き・表・JSONなど、出力の形を明示すること。後工程での利用や評価が楽になる。",
+    "id": "output-format",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "Zero-shot プロンプティング",
+    "english": "zero-shot prompting",
+    "definition": "例を示さずに指示だけで作業させる方法。単純な作業や、モデルが十分に理解している作業に向く。",
+    "id": "zeroshot",
+    "url": "https://prompt.or.jp/glossary/zero-shot",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "Chain of Thought（思考の連鎖）",
+    "english": "Chain of Thought",
+    "definition": "結論の前に途中の考え方を書かせることで、計算や多段の推論の精度を上げる手法。",
+    "id": "cot",
+    "url": "https://prompt.or.jp/glossary/chain-of-thought",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "Few-shot プロンプティング",
+    "english": "few-shot prompting",
+    "definition": "望む出力の例を数個示して、形式や判断基準を学ばせる方法。分類やフォーマット変換に向く。",
+    "id": "fewshot",
+    "url": "https://prompt.or.jp/glossary/few-shot-prompting",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "プロンプト",
+    "english": "prompt",
+    "definition": "生成AIに与える指示や入力文の総称。目的・文脈・制約・出力形式を含めると精度が上がる。",
+    "id": "prompt",
+    "url": "https://prompt.or.jp/glossary/prompt",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "プロンプトエンジニアリング",
+    "english": "prompt engineering",
+    "definition": "生成AIから望む出力を安定して引き出すために、指示や文脈を設計・評価・改善する技術。",
+    "id": "prompt-engineering",
+    "url": "https://prompt.or.jp/glossary/prompt-engineering",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "プロンプトテンプレート",
+    "english": "prompt template",
+    "definition": "業務ごとに固定した指示の型。変数部分だけを差し替えて再利用する。",
+    "id": "prompt-template",
+    "url": "https://prompt.or.jp/glossary/prompt-template",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "プロンプトの評価",
+    "english": "prompt evaluation",
+    "definition": "出力を決めた基準で採点し、プロンプトを改善する手順。基準が無いと改善できない。",
+    "id": "evals",
+    "url": "https://prompt.or.jp/glossary/prompt-evaluation",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "プロンプトライブラリ",
+    "english": "prompt library",
+    "definition": "組織で使うプロンプトの型を一覧化し、評価結果とともに共有・更新する仕組み。",
+    "id": "prompt-library",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "メタプロンプティング",
+    "english": "meta-prompting",
+    "definition": "プロンプトそのものをAIに作らせたり改善させたりする手法。",
+    "id": "meta-prompting",
+    "url": "https://prompt.or.jp/glossary/meta-prompting",
+    "urlVerified": true
+  },
+  {
+    "category": "プロンプト手法",
+    "term": "役割指定（Role Prompting）",
+    "english": "role prompting",
+    "definition": "「あなたは〜の専門家です」と立場を与え、語彙や注意点の傾向を寄せる手法。",
+    "id": "role-prompting",
+    "url": "https://prompt.or.jp/glossary/role-prompting",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "アラインメント",
+    "english": "alignment",
+    "definition": "モデルの振る舞いを人間の意図や価値観に沿わせる取り組みの総称。",
+    "id": "alignment",
+    "url": "https://prompt.or.jp/glossary/alignment",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "埋め込み（Embedding）",
+    "english": "embedding",
+    "definition": "文章の意味を数値のベクトルに変換したもの。意味が近い文章はベクトルも近くなる。",
+    "id": "embedding",
+    "url": "https://prompt.or.jp/glossary/embedding",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "API",
+    "english": "Application Programming Interface",
+    "definition": "プログラムから生成AIを呼び出すための接続口。業務システムやワークフローに組み込むときに使う。",
+    "id": "api",
+    "url": "https://prompt.or.jp/glossary/api",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "オープンウェイトモデル",
+    "english": "open-weight model",
+    "definition": "学習済みの重み（パラメータ）が公開され、自社環境で動かせるモデル。",
+    "id": "open-weights",
+    "url": "https://prompt.or.jp/glossary/open-weights",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "指示チューニング",
+    "english": "instruction tuning",
+    "definition": "「指示と望ましい応答」の組でモデルを追加学習させ、人の指示に従えるようにする段階。",
+    "id": "instruction-tuning",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "モデル・技術",
+    "term": "蒸留・量子化",
+    "english": "distillation / quantization",
+    "definition": "大きなモデルを小さく軽くする手法。蒸留は振る舞いを写し取り、量子化は数値の精度を落とす。",
+    "id": "distillation-quantization",
+    "url": "https://prompt.or.jp/glossary/distillation",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "推論（Inference）",
+    "english": "inference",
+    "definition": "学習済みのモデルが入力に対して出力を生成すること。学習（トレーニング）と対になる言葉。",
+    "id": "inference",
+    "url": "https://prompt.or.jp/glossary/inference",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "チャンキング",
+    "english": "chunking",
+    "definition": "長い文書を検索しやすい大きさに分割すること。分け方がRAGの精度を左右する。",
+    "id": "chunking",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "モデル・技術",
+    "term": "PEFT / LoRA",
+    "english": "Parameter-Efficient Fine-Tuning / Low-Rank Adaptation",
+    "definition": "元の重みをほぼ据え置き、小さな追加部分だけを学習する軽量なファインチューニング。",
+    "id": "peft",
+    "url": "https://prompt.or.jp/glossary/peft",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "ファインチューニング",
+    "english": "fine-tuning",
+    "definition": "追加のデータでモデルの重みを更新し、口調や出力形式、専門領域の言い回しを固定する手法。",
+    "id": "finetuning",
+    "url": "https://prompt.or.jp/glossary/fine-tuning",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "ベクトルデータベース",
+    "english": "vector database",
+    "definition": "埋め込みベクトルを保存し、意味の近い文書を高速に探すためのデータベース。",
+    "id": "vector-database",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "モデル・技術",
+    "term": "マルチモーダル",
+    "english": "multimodal",
+    "definition": "文章だけでなく画像・音声・動画など複数の種類の入出力を1つのモデルで扱えること。",
+    "id": "multimodal",
+    "url": "https://prompt.or.jp/glossary/multimodal",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "RAG（検索拡張生成）",
+    "english": "Retrieval-Augmented Generation",
+    "definition": "質問に関連する文書を検索してプロンプトに差し込み、それを根拠に答えさせる仕組み。社内知識や最新情報に強い。",
+    "id": "rag",
+    "url": "https://prompt.or.jp/glossary/rag",
+    "urlVerified": true
+  },
+  {
+    "category": "モデル・技術",
+    "term": "リランキング",
+    "english": "reranking",
+    "definition": "検索で得た候補を、質問との関連度で並べ直す工程。RAGの精度を上げる。",
+    "id": "reranking",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "AIエージェント",
+    "english": "AI agent",
+    "definition": "目標を与えると、自分で手順を組み立ててツールを使いながら作業を進めるAI。自律性・ツール利用・反復が特徴。",
+    "id": "agent",
+    "url": "https://prompt.or.jp/glossary/ai-agent",
+    "urlVerified": true
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "エージェントのメモリ（状態管理）",
+    "english": "agent memory",
+    "definition": "長い作業で「何をして何が分かったか」を保持する仕組み。履歴の要約や外部への保存を含む。",
+    "id": "memory",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "エージェントループ",
+    "english": "agent loop",
+    "definition": "認知 → 判断 → 実行 → 結果の認知を、目標達成まで繰り返すエージェントの基本動作。",
+    "id": "agent-loop",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "MCP（Model Context Protocol）",
+    "english": "Model Context Protocol",
+    "definition": "AIモデルと外部のツール・データ源をつなぐための共通規格。ツールを一度作れば複数のAIから使える。",
+    "id": "mcp",
+    "url": "https://prompt.or.jp/glossary/mcp",
+    "urlVerified": true
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "ガードレール",
+    "english": "guardrails",
+    "definition": "AIの入出力を検査し、危険な操作や不適切な出力を止める仕組み。エージェント運用に必須。",
+    "id": "guardrails",
+    "url": "https://prompt.or.jp/glossary/guardrails",
+    "urlVerified": true
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "コンテキストエンジニアリング",
+    "english": "context engineering",
+    "definition": "モデルに渡す情報全体（指示・履歴・文書・ツール定義）を、何を・どの順で・どれだけ渡すかという観点で設計する技術。",
+    "id": "context-engineering",
+    "url": "https://prompt.or.jp/glossary/context-engineering",
+    "urlVerified": true
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "ツール利用",
+    "english": "tool use",
+    "definition": "エージェントが検索・計算・API・ファイル操作などの外部機能を呼び出して作業を進めること。",
+    "id": "tool-use",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "ヒューマン・イン・ザ・ループ",
+    "english": "human-in-the-loop",
+    "definition": "AIの作業の要所に人の確認・承認を組み込む設計。重要度が高い操作ほど人の関与を厚くする。",
+    "id": "human-in-the-loop",
+    "url": "https://prompt.or.jp/glossary/human-in-the-loop",
+    "urlVerified": true
+  },
+  {
+    "category": "エージェント・RAG",
+    "term": "Function Calling（ツール呼び出し）",
+    "english": "function calling",
+    "definition": "モデルに使えるツールの定義を渡し、必要なときに構造化された呼び出しを返させる仕組み。実行はプログラム側が行う。",
+    "id": "function-calling",
+    "url": "https://prompt.or.jp/glossary/function-calling",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "EU AI Act（EU AI法）",
+    "english": "EU Artificial Intelligence Act",
+    "definition": "EUのAI規制。用途のリスクに応じて4段階に分け、高リスクほど厳しい義務を課す。",
+    "id": "eu-ai-act",
+    "url": "https://prompt.or.jp/glossary/eu-ai-act",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "AIガバナンス",
+    "english": "AI governance",
+    "definition": "組織としてAIの利用ルール・責任・監査の仕組みを整えること。ガイドラインは随時更新される。",
+    "id": "ai-governance",
+    "url": "https://prompt.or.jp/glossary/ai-governance",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "AI事業者ガイドライン",
+    "english": "AI Business Operator Guidelines",
+    "definition": "日本政府がまとめたAI事業者向けの指針。開発・提供・利用の立場ごとに留意点を示す。",
+    "id": "ai-business-guidelines",
+    "url": "https://prompt.or.jp/glossary/ai-business-guidelines",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "AI推進法",
+    "english": "AI Promotion Act",
+    "definition": "日本のAI関連の基本法。国や事業者の役割を定め、研究開発と活用の推進を図る。",
+    "id": "ai-promotion-act",
+    "url": "https://prompt.or.jp/glossary/ai-promotion-act",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "AIバイアス",
+    "english": "AI bias",
+    "definition": "学習データの偏りが出力に反映され、特定の属性に不利な判断や表現が混ざること。検証しないと見えない。",
+    "id": "bias",
+    "url": "https://prompt.or.jp/glossary/ai-bias",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "学習データの利用設定（オプトアウト）",
+    "english": "opt-out",
+    "definition": "入力した内容がサービス側の学習に使われるかどうかの設定。業務利用では必ず確認する。",
+    "id": "opt-out",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "個人情報・機密情報の入力管理",
+    "english": "personal and confidential data input management",
+    "definition": "生成AIに入力してよい情報の範囲を決め、匿名化・マスキングをしてから渡す運用。",
+    "id": "input-management",
+    "url": "https://prompt.or.jp/glossary/personal-data",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "個人情報保護法",
+    "english": "Act on the Protection of Personal Information",
+    "definition": "個人情報の取り扱いを定める日本の法律。個人データをAIサービスに入力する行為の整理（第三者提供・委託）が論点になる。",
+    "id": "appi",
+    "url": "https://prompt.or.jp/glossary/appi",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "ジェイルブレイク",
+    "english": "jailbreak",
+    "definition": "安全のための制限を回避するよう仕向ける入力。サービス提供者は検知と対策を継続する。",
+    "id": "jailbreak",
+    "url": "https://prompt.or.jp/glossary/jailbreak",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "生成AIと著作権",
+    "english": "generative AI and copyright",
+    "definition": "学習段階の利用と、生成物が既存の著作物に似ているかが論点。実務では著作物をそのままプロンプトに入力しない。",
+    "id": "copyright",
+    "url": "https://prompt.or.jp/glossary/copyright",
+    "urlVerified": true
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "透明性",
+    "english": "transparency",
+    "definition": "AIが関与したこと、どの根拠で出力したかを相手に示せる状態。対外文書では表示ルールを決める。",
+    "id": "transparency",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  },
+  {
+    "category": "倫理・法務・リスク",
+    "term": "プロンプトインジェクション",
+    "english": "prompt injection",
+    "definition": "外部の文章に仕込まれた指示でAIの挙動を乗っ取る攻撃。外部文章は「指示ではなくデータ」として扱うのが対策の基本。",
+    "id": "prompt-injection",
+    "url": "https://prompt.or.jp/glossary/prompt-injection",
+    "urlVerified": true
+  },
+  {
+    "category": "業務活用",
+    "term": "生成AIによる業務変革",
+    "english": "business transformation with generative AI",
+    "definition": "生成AIを個人の効率化にとどめず、業務の流れと役割分担を設計し直すこと。",
+    "id": "business-transformation",
+    "url": "https://prompt.or.jp/glossary/dx-with-genai",
+    "urlVerified": true
+  },
+  {
+    "category": "業務活用",
+    "term": "生成AIリテラシー",
+    "english": "generative AI literacy",
+    "definition": "生成AIの仕組み・得意不得意・リスクを理解し、業務で安全に使いこなす力。",
+    "id": "ai-literacy",
+    "url": "https://prompt.or.jp/glossary/ai-literacy",
+    "urlVerified": true
+  },
+  {
+    "category": "業務活用",
+    "term": "PEP検定（Prompt Engineering Professional）",
+    "english": "Prompt Engineering Professional",
+    "definition": "日本プロンプトエンジニアリング協会が実施する、プロンプト設計・評価・応用スキルの認定試験。CBT・100問60分・随時受験。",
+    "id": "pep-certification",
+    "url": "https://prompt.or.jp/glossary/pep-certification",
+    "urlVerified": true
+  },
+  {
+    "category": "業務活用",
+    "term": "要約",
+    "english": "summarization",
+    "definition": "文章の要点を短くまとめる作業。誰が何のために読むかで残す情報が変わる。",
+    "id": "summarization",
+    "url": "https://prompt.or.jp/glossary/summarization",
+    "urlVerified": true
+  },
+  {
+    "category": "業務活用",
+    "term": "ワークフロー自動化",
+    "english": "workflow automation",
+    "definition": "入力 → 生成 → 保存・通知のような定型の流れを、ツールで人手なしに回すこと。",
+    "id": "workflow-automation",
+    "url": "https://prompt.or.jp/glossary",
+    "urlVerified": false
+  }
+]

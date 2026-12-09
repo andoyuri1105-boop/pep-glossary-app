@@ -127,7 +127,9 @@
         "6.8 LLMの活用のコツ",
         57
       ]
-    ]
+    ],
+    "sourceType": "pep-pdf",
+    "accessNote": "公開版にPDF本体は含まれません。表示ページはPDFのページ索引です。"
   },
   {
     "id": "ch02",
@@ -273,7 +275,9 @@
         "4.18 推論モデル時代のプロンプト設計",
         53
       ]
-    ]
+    ],
+    "sourceType": "pep-pdf",
+    "accessNote": "公開版にPDF本体は含まれません。表示ページはPDFのページ索引です。"
   },
   {
     "id": "ch03",
@@ -451,7 +455,9 @@
         "5.10 ビジュアル資料の自動生成",
         67
       ]
-    ]
+    ],
+    "sourceType": "pep-pdf",
+    "accessNote": "公開版にPDF本体は含まれません。表示ページはPDFのページ索引です。"
   },
   {
     "id": "ch04",
@@ -537,7 +543,9 @@
         "5.4 全体の総括",
         40
       ]
-    ]
+    ],
+    "sourceType": "pep-pdf",
+    "accessNote": "公開版にPDF本体は含まれません。表示ページはPDFのページ索引です。"
   },
   {
     "id": "ch05",
@@ -639,7 +647,9 @@
         "5.2 将来に向けて検討すべきこと",
         58
       ]
-    ]
+    ],
+    "sourceType": "pep-pdf",
+    "accessNote": "公開版にPDF本体は含まれません。表示ページはPDFのページ索引です。"
   },
   {
     "id": "ch06",
@@ -845,7 +855,9 @@
         "7.4 2026年の展望と日本企業の課題",
         83
       ]
-    ]
+    ],
+    "sourceType": "pep-pdf",
+    "accessNote": "公開版にPDF本体は含まれません。表示ページはPDFのページ索引です。"
   },
   {
     "id": "summary",
@@ -867,7 +879,8 @@
         "模擬試験・成果物概要",
         2
       ]
-    ]
+    ],
+    "sourceType": "study-reference"
   },
   {
     "id": "reference-edited",
@@ -905,7 +918,8 @@
         "章別用語表・復習",
         68
       ]
-    ]
+    ],
+    "sourceType": "study-reference"
   },
   {
     "id": "study-notes-edited",
@@ -943,6 +957,56 @@
         "第6章 エージェント",
         23
       ]
-    ]
+    ],
+    "sourceType": "study-reference"
+  },
+  {
+    "id": "official-glossary",
+    "name": "日本プロンプトエンジニアリング協会 公式用語集",
+    "file": null,
+    "url": "https://prompt.or.jp/glossary",
+    "pages": "69語・6カテゴリ",
+    "kind": "公式用語集",
+    "sourceType": "official-glossary",
+    "themes": "基礎、プロンプト手法、モデル・技術、エージェント・RAG、倫理・法務・リスク、業務活用",
+    "outline": [
+      [
+        "基礎（14語）",
+        "https://prompt.or.jp/glossary"
+      ],
+      [
+        "プロンプト手法（15語）",
+        "https://prompt.or.jp/glossary"
+      ],
+      [
+        "モデル・技術（14語）",
+        "https://prompt.or.jp/glossary"
+      ],
+      [
+        "エージェント・RAG（9語）",
+        "https://prompt.or.jp/glossary"
+      ],
+      [
+        "倫理・法務・リスク（12語）",
+        "https://prompt.or.jp/glossary"
+      ],
+      [
+        "業務活用（5語）",
+        "https://prompt.or.jp/glossary"
+      ]
+    ],
+    "accessNote": "用語詳細には確認できた個別URLを表示し、個別ページを確認できない語は一覧ページを開きます。"
+  },
+  {
+    "id": "english-dictionary",
+    "name": "Cambridge Dictionary（英語の意味・発音確認用）",
+    "file": null,
+    "url": "https://dictionary.cambridge.org/dictionary/english/",
+    "pages": "オンライン辞書",
+    "kind": "外部辞書",
+    "sourceType": "external-dictionary",
+    "themes": "英単語の意味と発音を確認するための辞書。PEP検定の公式定義や試験範囲ではありません。",
+    "outline": [],
+    "accessNote": "英語語句から辞書項目へ移動できます。カタカナ読みは学習補助で、発音記号は辞書ページで確認してください。"
   }
 ]
