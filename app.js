@@ -1,4 +1,5 @@
-const loadJSON = async path => (await fetch(path)).json();
+const VERSION = '48144265872643243fc85e0efedc64d29b88dadf';
+const loadJSON = async path => (await fetch(`${path}?v=${VERSION}`)).json();
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let terms=[], sources=[], comparisons=[];
 const sourceById=()=>Object.fromEntries(sources.map(s=>[s.id,s]));
