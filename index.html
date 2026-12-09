@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef5f0">
+  <title>PEP用語ノート</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><div class="brand-mark">P</div><div><strong>PEP用語ノート</strong><small>公式PDFで用語をつなげて学ぶ</small></div><button id="sourceTop" class="icon-button" aria-label="資料一覧">▤</button></header>
+  <main>
+    <section id="homeView" class="view active">
+      <div class="hero"><span class="eyebrow">STUDY LIBRARY</span><h1>ことばの違いまで、<br>すっきり整理。</h1><p>略語・英語・出典をひとつの画面で確認。似た用語は並べて比べられます。</p></div>
+      <div class="stat-grid"><div class="stat"><b id="termCount">—</b><span>用語</span></div><div class="stat"><b>6</b><span>章資料</span></div><div class="stat"><b>9</b><span>PDF資料</span></div></div>
+      <div class="section-head"><div><span class="eyebrow">FIND A TERM</span><h2>用語を探す</h2></div><button class="text-button" data-go="terms">すべて見る →</button></div>
+      <div class="searchbox"><span>⌕</span><input id="homeSearch" type="search" placeholder="日本語・略語・英語から検索" autocomplete="off"><button class="clear-search" aria-label="検索を消去">×</button></div>
+      <div id="homeResults" class="term-list"></div>
+      <div class="section-head compact"><div><span class="eyebrow">COMPARE</span><h2>よく混同する用語</h2></div><button class="text-button" data-go="compare">比較する →</button></div>
+      <div id="quickPairs" class="pair-grid"></div>
+      <div class="notice"><b>出典について</b><p>章スライドを定義の主根拠として表示します。英語の意味・読みはPDF外の学習補助として区別し、PDF記載のように見せません。</p></div>
+    </section>
+
+    <section id="termsView" class="view">
+      <div class="page-title"><span class="eyebrow">GLOSSARY</span><h1>用語集</h1><p>日本語・略語・英語・説明文をまとめて検索できます。</p></div>
+      <div class="searchbox sticky-search"><span>⌕</span><input id="termSearch" type="search" placeholder="例：RAG / retrieval / 検索拡張" autocomplete="off"><button class="clear-search" aria-label="検索を消去">×</button></div>
+      <div class="filters"><select id="chapterFilter" aria-label="章で絞り込む"><option value="all">すべての章</option></select><span id="resultCount" class="result-count"></span></div>
+      <div id="termResults" class="term-list"></div>
+      <div id="emptyTerms" class="empty hidden">一致する用語がありません。別の言葉で検索してください。</div>
+    </section>
+
+    <section id="compareView" class="view">
+      <div class="page-title"><span class="eyebrow">SIDE BY SIDE</span><h1>似た用語を比較</h1><p>比べたい言葉を選んで、共通点と見分け方を確認します。</p></div>
+      <div class="compare-select"><label>用語 A<select id="compareA"></select></label><button id="swapTerms" class="swap" aria-label="左右を入れ替える">⇄</button><label>用語 B<select id="compareB"></select></label></div>
+      <div id="compareResult" class="compare-result"></div>
+      <div class="compare-picks"><h2>比較例</h2><div id="allPairs" class="pair-grid"></div></div>
+    </section>
+
+    <section id="sourcesView" class="view">
+      <div class="page-title"><span class="eyebrow">SOURCE INDEX</span><h1>資料・出典</h1><p>添付されたPDFを資料ごとに開き、章・節とページをたどれます。</p></div>
+      <div class="notice source-note"><b>資料の扱い</b><p>「主要資料」は6章のスライドPDFです。「補助資料」は学習用編集版または調査概要で、公式定義の根拠には使わず、表現差がある場合は章資料を優先します。</p></div>
+      <div id="sourceList" class="source-list"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="メインメニュー">
+    <button class="nav-item active" data-view="home"><span>⌂</span>ホーム</button>
+    <button class="nav-item" data-view="terms"><span>⌕</span>用語集</button>
+    <button class="nav-item" data-view="compare"><span>⇄</span>比較</button>
+    <button class="nav-item" data-view="sources"><span>▤</span>資料</button>
+  </nav>
+  <div id="detailLayer" class="layer hidden" aria-hidden="true"><button id="layerShade" class="shade" aria-label="閉じる"></button><article id="detailPanel" class="detail-panel"></article></div>
+  <script src="app.js"></script>
+</body>
+</html>
